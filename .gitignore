@@ -1,0 +1,32 @@
+# Python virtual environments
+venv/
+backend/venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secret environment files
+.env
+*.env
+api.env
+backend/api.env
+
+# Google credentials / private keys
+backend/credentials/
+service_account.json
+service_account*.json
+
+# IDE files
+.vscode/
+.idea/
+
+# Windows / macOS files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log

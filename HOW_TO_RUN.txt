@@ -1,0 +1,35 @@
+CLAIMGUARD — HOW TO RUN
+========================
+
+FOLDER STRUCTURE:
+  ClaimGuard/
+  ├── backend/       ← Python server (FastAPI)
+  ├── webapp/        ← Web app (just open index.html)
+  └── HOW_TO_RUN.txt
+
+STEP 1 — Open Terminal (Command Prompt)
+  Windows: Press Windows key, search "cmd", open it
+  Mac:     Press Cmd+Space, type "Terminal", open it
+
+STEP 2 — Go to the backend folder
+  Windows: cd C:\Users\YourName\Downloads\ClaimGuard\backend
+  Mac/Linux: cd ~/Downloads/ClaimGuard/backend
+
+STEP 3 — Install dependencies (first time only, takes ~2 min)
+  Windows: pip install -r requirements.txt
+  Mac:     pip3 install -r requirements.txt
+
+STEP 4 — Start the backend server
+  Windows: python main.py
+  Mac:     python3 main.py
+
+  You should see: "Uvicorn running on http://0.0.0.0:8000"
+  *** LEAVE THIS WINDOW OPEN ***
+
+STEP 5 — Open the web app
+  Simply double-click: ClaimGuard/webapp/index.html
+  (Opens in your browser)
+
+  OR open http://localhost:8000/docs to test the API directly.
+
+DONE! The sidebar in the app shows "Backend: Online" when connected.
